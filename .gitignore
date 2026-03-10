@@ -1,0 +1,15 @@
+# Ignore the massive AI model weights
+*.gguf
+
+# Ignore your private memory database
+*.db
+ai_memory.db
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore VS Code settings
+.vscode/
+venv/
+env/
